@@ -1,3 +1,10 @@
+> [!WARNING]
+> **本项目已废弃（Archived）** — 2026-12-22
+>
+> 废弃原因：方向对，但是思路不清晰。
+>
+> 仓库已归档为只读状态，现有代码、文档与提交历史均完整保留，不再维护。
+
 # agent-memory · 个人 Agent 外挂记忆系统
 
 [![CI](https://github.com/valiantyan/agent_memory/actions/workflows/ci.yml/badge.svg)](https://github.com/valiantyan/agent_memory/actions/workflows/ci.yml)
